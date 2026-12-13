@@ -1,0 +1,18 @@
+# Anotasi LLM (src/trial_annotation_llm.py)
+openpyxl>=3.1
+anthropic>=2.17
+
+# Olah data
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+
+# Model (di Google Colab, torch dengan GPU sudah tersedia)
+torch>=2.3
+transformers>=4.44
+datasets>=2.20
+accelerate>=0.33
+
+# Visualisasi dan notebook
+matplotlib>=3.8
+jupyter

@@ -1,0 +1,66 @@
+# ===== Rahasia (API key LLM, token Hugging Face, dll) =====
+.env
+.env.*
+!.env.example
+
+# ===== Model hasil training (ukurannya ratusan MB) =====
+models/*
+!models/.gitkeep
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# ===== Repo IndoNLU: cukup simpan dataset EmoT, sisanya bisa diunduh ulang =====
+arsip/alur_lama_5label/01_data/raw/indonlu-master/*
+!arsip/alur_lama_5label/01_data/raw/indonlu-master/dataset/
+arsip/alur_lama_5label/01_data/raw/indonlu-master/dataset/*
+!arsip/alur_lama_5label/01_data/raw/indonlu-master/dataset/emot_emotion-twitter/
+
+# ===== Log dan output training sementara =====
+logs/*
+!logs/.gitkeep
+runs/
+wandb/
+mlruns/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Editor dan OS =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.xlsx
+
+# ===== Hasil training dari Colab (berisi teks responden) =====
+result/
+
+# ===== Data (raw dan intermediate — dataset bersih ada di Kaggle) =====
+data/
+
+# ===== Arsip alur lama =====
+arsip/
+
+# ===== Dokumen internal =====
+docs/
+
+# ===== Paket dataset Kaggle =====
+dataset_kaggle/
+
+# ===== Artikel =====
+artikel/
+
+# ===== Model outputs =====
+models/
